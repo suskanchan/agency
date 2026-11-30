@@ -1,0 +1,40 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import posts from "../../data/liren/posts.json";
+import articleMarkup from "../../data/liren/pages/blog-post.html?raw";
+export function getStaticPaths() {
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+const { post } = Astro.props;
+---
+<SiteLayout title={`${post.title} — Liren Agency`} description={post.description} pageCss="blog-post">
+  {post.slug === "why-astro-for-agency-sites" ? (
+    <Fragment set:html={articleMarkup} />
+  ) : (
+    <main id="main">
+      <article>
+        <header class="relative overflow-hidden border-b border-line pt-20 pb-10">
+          <div class="wrap mx-auto max-w-[720px]">
+            <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px] tracking-[.16em] text-muted uppercase">
+              <span class="text-ink">{post.category}</span>
+              <span aria-hidden="true">·</span>
+              <time>{post.date}</time>
+            </div>
+            <h1 class="post-hero-title mt-6 font-serif text-ink">{post.title}</h1>
+            <p class="mt-6 text-[20px] leading-[1.5] text-ink-2">{post.description}</p>
+          </div>
+          <div class="wrap">
+            <div class="mt-12 aspect-video overflow-hidden rounded-[20px] bg-bg-2">
+              <img class="h-full w-full object-cover" src={post.image} alt="" />
+            </div>
+          </div>
+        </header>
+        <div class="wrap mx-auto max-w-[720px]">
+          <div class="post-prose pt-20 pb-10">
+            <p>{post.description}</p>
+          </div>
+        </div>
+      </article>
+    </main>
+  )}
+</SiteLayout>

@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import pageMarkup from "../../data/liren/pages/work.html?raw";
+---
+<SiteLayout title="Projects & Case Studies in Web Design — Liren Agency" description="Selected client work across web design, development, SEO, and brand identity — case studies showing the process and the results each launch delivered." pageCss="work">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>

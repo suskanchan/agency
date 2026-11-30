@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "why-astro-for-agency-sites",
+    "title": "Why we picked Astro for agency sites",
+    "description": "After two years of framework tourism, we standardized on Astro for most of our client work. Here’s why — and when we still reach for something else.",
+    "category": "Engineering",
+    "date": "April 2, 2026",
+    "image": "/assets/_astro/post-1.oJxZD6Ql_Z1YUtjE.webp"
+  },
+  {
+    "slug": "designing-for-slow-connections",
+    "title": "Designing for slow connections, not your MacBook",
+    "description": "Most of your visitors aren’t on gigabit fiber with an M3 Pro. Design with their reality in mind — your conversion rate will thank you.",
+    "category": "Design",
+    "date": "Mar 18, 2026",
+    "image": "/assets/_astro/post-2.vMqwFXAj_1xzs2h.webp"
+  },
+  {
+    "slug": "seo-audits-we-actually-run",
+    "title": "The SEO audit we actually run (and the one you should skip)",
+    "description": "A short, honest breakdown of the technical SEO checks that matter for most sites — and the ones that just pad a deliverable.",
+    "category": "SEO",
+    "date": "Feb 20, 2026",
+    "image": "/assets/_astro/post-3.Cm7MMw85_1JCBxQ.webp"
+  },
+  {
+    "slug": "running-discovery-workshops",
+    "title": "How we run a two-week discovery, without it turning into a swamp",
+    "description": "A tight, opinionated playbook for running a discovery phase that actually produces a plan — not a hundred Miro stickies.",
+    "category": "Process",
+    "date": "Jan 28, 2026",
+    "image": "/assets/_astro/post-4.MAltAwz7_1y5kN0.webp"
+  },
+  {
+    "slug": "pricing-a-small-agency",
+    "title": "Pricing a small agency without losing your mind",
+    "description": "How we moved from hourly billing to fixed-scope pricing, what broke along the way, and what we’d do differently.",
+    "category": "Business",
+    "date": "Dec 10, 2025",
+    "image": "/assets/_astro/post-5.CbnuuDTq_1yC1m3.webp"
+  }
+]

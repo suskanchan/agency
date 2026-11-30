@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import pageMarkup from "../../data/liren/pages/work-single.html?raw";
+---
+<SiteLayout title="Northwind SaaS marketing site — Liren Agency" description="A six-week rebuild of the Northwind marketing site on Astro and Sanity around a new brand system: demo requests up 112% and a Lighthouse score of 98." pageCss="work-single">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>

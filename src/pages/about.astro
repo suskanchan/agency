@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import pageMarkup from "../data/liren/pages/about.html?raw";
+---
+<SiteLayout title="About Us: Our Story, Team & Studio Values — Liren Agency" description="Meet the small team behind Liren: our story since 2018, the values that shape every project, and the designers and engineers who will build your website." pageCss="about">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>
