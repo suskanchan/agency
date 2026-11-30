@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import homeMarkup from "../data/home.html?raw";
+---
+<SiteLayout title="Altair — Portfolio theme" description="A portfolio theme for designers and developers.">
+  <Fragment set:html={homeMarkup} />
+</SiteLayout>
