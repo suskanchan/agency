@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import pageMarkup from "../data/liren/pages/home.html?raw";
+---
+<SiteLayout title="Liren Agency — Web Design & Development for Growing Teams" description="Liren is an independent web design and development studio building fast, accessible, SEO-friendly websites for growing teams. Start your project today." pageCss="home">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>

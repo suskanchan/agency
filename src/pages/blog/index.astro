@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import pageMarkup from "../../data/liren/pages/blog.html?raw";
+---
+<SiteLayout title="Blog: Notes on Web Design, SEO & Studio Life — Liren Agency" description="Essays and field notes on web design, engineering, SEO, and running a small agency — practical lessons from the client projects we design and ship." pageCss="blog">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>
